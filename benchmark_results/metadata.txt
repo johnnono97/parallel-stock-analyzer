@@ -1,0 +1,10 @@
+timestamp=2026-08-13T20:59:20.147836-05:00
+host=p005
+platform=Linux-6.8.0-48-generic-x86_64-with-glibc2.35
+python=3.10.12
+go=go version go1.18.1 linux/amd64
+repetitions=10
+workers=[2, 4, 6, 8, 12]
+iterations_per_run=100
+chunk_size=10000
+input=data

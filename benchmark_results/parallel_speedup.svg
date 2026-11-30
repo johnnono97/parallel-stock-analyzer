@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="38" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold">Static Map-Reduce Speedup</text>
+<line x1="90" y1="75" x2="90" y2="480" stroke="#222" stroke-width="2"/>
+<line x1="90" y1="480" x2="865" y2="480" stroke="#222" stroke-width="2"/>
+<line x1="90" y1="480.0" x2="865" y2="480.0" stroke="#ddd"/>
+<text x="78" y="485.0" text-anchor="end" font-family="Arial" font-size="14">0</text>
+<line x1="90" y1="418.6363636363636" x2="865" y2="418.6363636363636" stroke="#ddd"/>
+<text x="78" y="423.6363636363636" text-anchor="end" font-family="Arial" font-size="14">2</text>
+<line x1="90" y1="357.2727272727273" x2="865" y2="357.2727272727273" stroke="#ddd"/>
+<text x="78" y="362.2727272727273" text-anchor="end" font-family="Arial" font-size="14">4</text>
+<line x1="90" y1="295.9090909090909" x2="865" y2="295.9090909090909" stroke="#ddd"/>
+<text x="78" y="300.9090909090909" text-anchor="end" font-family="Arial" font-size="14">6</text>
+<line x1="90" y1="234.5454545454546" x2="865" y2="234.5454545454546" stroke="#ddd"/>
+<text x="78" y="239.5454545454546" text-anchor="end" font-family="Arial" font-size="14">8</text>
+<line x1="90" y1="173.1818181818182" x2="865" y2="173.1818181818182" stroke="#ddd"/>
+<text x="78" y="178.1818181818182" text-anchor="end" font-family="Arial" font-size="14">10</text>
+<line x1="90" y1="111.81818181818181" x2="865" y2="111.81818181818181" stroke="#ddd"/>
+<text x="78" y="116.81818181818181" text-anchor="end" font-family="Arial" font-size="14">12</text>
+<line x1="90" y1="50.454545454545496" x2="865" y2="50.454545454545496" stroke="#ddd"/>
+<text x="78" y="55.454545454545496" text-anchor="end" font-family="Arial" font-size="14">14</text>
+<text x="90.0" y="510" text-anchor="middle" font-family="Arial" font-size="15">2</text>
+<text x="245.0" y="510" text-anchor="middle" font-family="Arial" font-size="15">4</text>
+<text x="400.0" y="510" text-anchor="middle" font-family="Arial" font-size="15">6</text>
+<text x="555.0" y="510" text-anchor="middle" font-family="Arial" font-size="15">8</text>
+<text x="865.0" y="510" text-anchor="middle" font-family="Arial" font-size="15">12</text>
+<polyline points="90.0,418.6363636363636 245.0,357.2727272727273 400.0,295.9090909090909 555.0,234.5454545454546 865.0,111.81818181818181" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="90.0,449.3849337562177 245.0,445.15215537317573 400.0,439.35975871133127 555.0,421.43814569814504 865.0,420.1468717265741" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="90.0" cy="449.3849337562177" r="6" fill="#2563eb"/>
+<text x="90.0" y="436.3849337562177" text-anchor="middle" font-family="Arial" font-size="14">1.00x</text>
+<circle cx="245.0" cy="445.15215537317573" r="6" fill="#2563eb"/>
+<text x="245.0" y="432.15215537317573" text-anchor="middle" font-family="Arial" font-size="14">1.14x</text>
+<circle cx="400.0" cy="439.35975871133127" r="6" fill="#2563eb"/>
+<text x="400.0" y="426.35975871133127" text-anchor="middle" font-family="Arial" font-size="14">1.32x</text>
+<circle cx="555.0" cy="421.43814569814504" r="6" fill="#2563eb"/>
+<text x="555.0" y="408.43814569814504" text-anchor="middle" font-family="Arial" font-size="14">1.91x</text>
+<circle cx="865.0" cy="420.1468717265741" r="6" fill="#2563eb"/>
+<text x="865.0" y="407.1468717265741" text-anchor="middle" font-family="Arial" font-size="14">1.95x</text>
+<text x="477.5" y="540" text-anchor="middle" font-family="Arial" font-size="17">Worker goroutines</text>
+<text x="24" y="277.5" transform="rotate(-90 24 277.5)" text-anchor="middle" font-family="Arial" font-size="17">Speedup</text>
+<line x1="680" y1="52" x2="720" y2="52" stroke="#2563eb" stroke-width="4"/><text x="730" y="57" font-family="Arial" font-size="14">Measured</text>
+<line x1="680" y1="72" x2="720" y2="72" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/><text x="730" y="77" font-family="Arial" font-size="14">Ideal</text>
+</svg>

@@ -1,0 +1,5 @@
+stock_benchmark
+stock_benchmark.exe
+slurm/out/*
+!slurm/out/.gitkeep
+__pycache__/
